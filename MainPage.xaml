@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ödev2.MainPage"
+             Title="Ana Sayfa"
+             BackgroundColor="#F5F7FA">
+
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center" HorizontalOptions="Center">
+
+        <!-- Profil Fotoğrafı -->
+        <Frame CornerRadius="90"
+               HeightRequest="180"
+               WidthRequest="180"
+               Padding="0"
+               IsClippedToBounds="True"
+               BorderColor="#2563EB"
+               HorizontalOptions="Center">
+            <Image Source="profil.jpg"
+                   Aspect="AspectFill"
+                   HeightRequest="180"
+                   WidthRequest="180" />
+        </Frame>
+
+        <!-- Öğrenci Adı Soyadı -->
+        <Label Text="Yunus Emre Savurman"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="#1E293B"
+               HorizontalTextAlignment="Center" />
+
+        <!-- Bölüm ve Ders Bilgisi -->
+        <Label Text="Bartın Üniversitesi - Bilgisayar Mühendisliği"
+               FontSize="16"
+               TextColor="#475569"
+               HorizontalTextAlignment="Center" />
+
+        <Label Text="BSM352 Görsel Programlama - Ödev 2"
+               FontSize="14"
+               TextColor="#2563EB"
+               HorizontalTextAlignment="Center" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

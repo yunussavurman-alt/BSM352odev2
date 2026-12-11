@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ödev2.RenkSayfasi"
+             Title="Renk Seçici">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Frame BackgroundColor="White" BorderColor="#CBD5E1" Padding="20">
+            <VerticalStackLayout Spacing="12">
+
+                <!-- Kırmızı -->
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Kırmızı (Red):" FontAttributes="Bold" TextColor="Red" />
+                    <Label x:Name="KirmiziLabel" Text="100" FontAttributes="Bold" TextColor="Red" />
+                </HorizontalStackLayout>
+                <Slider x:Name="KirmiziSlider" Minimum="0" Maximum="255" Value="100" ValueChanged="RenkSlider_ValueChanged" />
+
+                <!-- Yeşil -->
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Yeşil (Green):" FontAttributes="Bold" TextColor="Green" />
+                    <Label x:Name="YesilLabel" Text="150" FontAttributes="Bold" TextColor="Green" />
+                </HorizontalStackLayout>
+                <Slider x:Name="YesilSlider" Minimum="0" Maximum="255" Value="150" ValueChanged="RenkSlider_ValueChanged" />
+
+                <!-- Mavi -->
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Mavi (Blue):" FontAttributes="Bold" TextColor="Blue" />
+                    <Label x:Name="MaviLabel" Text="200" FontAttributes="Bold" TextColor="Blue" />
+                </HorizontalStackLayout>
+                <Slider x:Name="MaviSlider" Minimum="0" Maximum="255" Value="200" ValueChanged="RenkSlider_ValueChanged" />
+
+                <!-- Renk Kodu (#RRGGBB) -->
+                <Label x:Name="RenkKoduLabel"
+                       Text="#6496C8"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center" />
+
+                <!-- Butonlar -->
+                <HorizontalStackLayout Spacing="15" HorizontalOptions="Center">
+                    <Button Text="Kopyala"
+                            BackgroundColor="#1E293B"
+                            TextColor="White"
+                            Clicked="KopyalaButton_Clicked" />
+
+                    <Button Text="Rastgele Renk"
+                            BackgroundColor="#2563EB"
+                            TextColor="White"
+                            Clicked="RastgeleButton_Clicked" />
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>

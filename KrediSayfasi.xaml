@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ödev2.KrediSayfasi"
+             Title="Kredi Hesaplama"
+             BackgroundColor="#F5F7FA">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Kredi Türü" FontAttributes="Bold" TextColor="#1E293B" />
+            <Picker x:Name="KrediTuruPicker"
+                    Title="Kredi Türü Seçiniz"
+                    TextColor="Black"
+                    TitleColor="Gray"
+                    BackgroundColor="White">
+                <Picker.Items>
+                    <x:String>İhtiyaç Kredisi</x:String>
+                    <x:String>Konut Kredisi</x:String>
+                    <x:String>Taşıt Kredisi</x:String>
+                    <x:String>Ticari Kredisi</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Kredi Tutarı (TL)" FontAttributes="Bold" TextColor="#1E293B" />
+            <Entry x:Name="TutarEntry"
+                   Placeholder="Örn: 10000"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"
+                   BackgroundColor="White" />
+
+            <Label Text="Faiz Oranı (%)" FontAttributes="Bold" TextColor="#1E293B" />
+            <Entry x:Name="FaizEntry"
+                   Placeholder="Örn: 1.39"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"
+                   BackgroundColor="White" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Label Text="Vade (Ay):" FontAttributes="Bold" TextColor="#1E293B" />
+                <Label x:Name="VadeLabel" Text="12 Ay" FontAttributes="Bold" TextColor="#2563EB" />
+            </HorizontalStackLayout>
+
+            <Slider x:Name="VadeSlider"
+                    Minimum="1"
+                    Maximum="120"
+                    Value="12"
+                    ValueChanged="VadeSlider_ValueChanged" />
+
+            <Button Text="Hesapla"
+                    BackgroundColor="#2563EB"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    Clicked="HesaplaButton_Clicked" />
+
+            <!-- Hesaplama Sonuçları -->
+            <Frame BackgroundColor="White" BorderColor="#CBD5E1" Padding="15">
+                <VerticalStackLayout Spacing="8">
+                    <Label x:Name="AylikTaksitLabel" Text="Aylık Taksit: -" FontSize="16" FontAttributes="Bold" TextColor="Black" />
+                    <Label x:Name="ToplamOdemeLabel" Text="Toplam Ödeme: -" FontSize="15" TextColor="Black" />
+                    <Label x:Name="ToplamFaizLabel" Text="Toplam Faiz: -" FontSize="15" TextColor="Black" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
